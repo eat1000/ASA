@@ -15,7 +15,7 @@ The archive includes executable binary "asa", "lai", "psnps" and "kartag" pre-co
 Type "./asa --help" from the command line to display program options of "asa":
 
 	--bfile		Input genotype file in plink binary format.
-	--ifile		Input file that defines a panel of population-specific SNPs. The file is expected to have five columns without headers, which are SNP ID, population that the SNP is specific to, MAF in the population, minor and major alleles in reference populations.
+	--ifile		Input file that defines a panel of population-specific SNPs. The file is expected to have five columns without headers, which are in the order of SNP ID, population that the SNP is specific to, frequency of the population-specific allele in the population, population-specific allele and alternative allele.
 	--out		Output file name [default: asa].
 	--aiv		Calculate and output ancestral information vectors by the method of moment estimate.
 	--mle		Calculate and output ancestral information vectors by the approximate maximum likelihood estimate.
@@ -29,7 +29,7 @@ Type "./asa --help" from the command line to display program options of "asa":
 Type "./lai --help" from the command line to display program options of "lai":
 
 	--vfile		Prefix of haplotype file in bgzipped VCF format [.vcf.gz] with the associated index file in tbi or csi format [.vcf.gz.tbi] or [.vcf.gz.csi].
-	--ifile		Input file that defines a panel of population-specific SNPs. The file is expected to have seven columns without headers, which are in the order of SNP ID, population that the SNP is specific to, MAF in the population, minor and major alleles in reference populations, chromsome and position.
+	--ifile		Input file that defines a panel of population-specific SNPs. The file is expected to have seven columns without headers, which are in the order of SNP ID, population that the SNP is specific to, frequency of the population-specific allele in the population, population-specific allele and alternative allele, chromsome and position.
  	--out		Prefix of output file [default: lai].
   	--chr		Specify the chromosome for the analysis [default: 1].
    	--pop-allele-id	Output populaiton-specific alleles carried by the speficied individual.
